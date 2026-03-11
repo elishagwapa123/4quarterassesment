@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+</html>
+    <head>
+        <title>My First Website</title> 
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Elisha Alexandrea">
+        
+    </head>
+    <body>
+        <form name="sodium" action="page1.html" onsubmit="return validateSodiumForm();">
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" required>
+
+            <br></br>
+
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" required minlength="8">
+
+            <br></br>
+
+            <label for="birthday">Date:</label>
+            <input type="date" name="birthday" id="birthday" min="2000-01-01" max="2016-12-31" required>
+
+            <br></br>
+
+            <div>
+               <input type="radio" value="male" name="sex" id="sex_male">
+               <label for="sex_male">Male</label>
+               
+               <input type="radio" value="female" name="sex" id="sex_female">
+               <label for="sex_female">Female</label>
+
+                <input type="radio" value="others" name="sex" id="sex_others">
+               <label for="sex_others">Prefer not to say</label>
+            </div>
+             
+            <br></br>
+
+                <label for="favcolor">Favorite Color: </label>
+                <input type="color" name="favcolor" id="favcolor">
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+</html>
+    <head>
+        <title>My First Website</title> 
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Elisha Alexandrea">
+        <meta name="videoport"
+            content="width=device-width, initial-scale=1.0" >
+    </head>
+    <body>
+
+    <form name="checkout" action = "checkout.html" onsubmit="return calculateData()">
+       <label for="costumer"> Name of costumer: </label>
+        <input type="text" name="costumer" id="costumer" required>
+
+        <br>
+
+        <h1>What would like to purchase? </h1>
+        <p> Input how many would you like.</p>
+
+        <br>
+
+        <label for="oreo"> Oreo (12 pesos each): </label>
+        <input type="number" name="oreo" id="oreo" required>
+
+       <br></br>
+
+        <label for="matcha"> Matcha Powder 100g (150 pesos): </label>
+        <input type="number" name="matcha" id="matcha" required>
+
+        <br></br>
+
+        <label for="presto"> Presto (12 pesos each): </label>
+        <input type="number" name="presto" id="presto" required>
+
+        <br></br>
+
+         <label for="money"> How much money do you have for payment? </label>
+        <input type="number" name="money" id="money" required>
+
+        <br></br>
+    
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+        <script src="script.js"></script>
+    </body>
+
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+</html>
+    <head>
+        <title>My First Website</title> 
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Elisha Alexandrea">
+        <meta name="videoport"
+            content="width=device-width, initial-scale=1.0" >
+    </head>
+    <body>
+        <form name="grade-form" action = "grade.html" onsubmit="return validateForm()">
+            <label for="student"> Student name</label>
+            <input type="text" name="student" id="student" required>
+
+            <br>
+
+            <label for="previousGrade">Previous grade</label>
+            <input type="number" name="previousGrade" id="previousGrade" required min="0" max="100" step="0.01">
+
+            <br> 
+            
+            <label for="tentativeGrade">Tentative grade</label>
+            <input type="number" name="tentativeGrade" id="tentativeGrade" required min="0" max="100" step="0.01">
+
+            <br>
+
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+        
+        <script src="index.js"></script>
+    </body>
+</html>

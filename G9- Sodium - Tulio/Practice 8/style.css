@@ -1,0 +1,70 @@
+body{
+    margin: 0.5rem;
+}
+
+.header{
+    background-color: pink;
+    padding: 0.5rem;
+    border: 0 none transparent;
+    border-radius: 1rem;
+
+}
+
+.navbar{
+    background-color: rgb(161, 165, 219);
+    padding: 0.5rem;
+    border: 0 none transparent;
+    border-radius: 0.5rem;
+    width: 5rem;
+}
+
+.content{
+    background-color: pink;
+    padding: 0.5rem;
+    border: 0 none transparent;
+    border-radius: 1rem;
+
+}
+
+.main{
+    display: flex;
+    margin-top: 0.5rem;
+    gap: 0.5rem;
+}
+
+.footer{
+    background-color: rgb(34, 48, 253);
+    padding: 0.5rem;
+    border: 0 none transparent;
+    border-radius: 1rem;
+    gap: 1rem;
+}
+
+.video-1{
+    aspect-ratio: 16 / 9;
+    width: 30%;
+
+}
+
+.nav-item{
+    text-decoration: none;
+    color:black;
+    transition: background-color 0.5s;
+}
+.nav-item a{
+    text-decoration: none;
+    color:black;
+    transition: 0.5s;
+}
+
+.nav-item:hover a  {
+    color: lavender;
+}
+/*
+.nav-item:hover{
+    color:rgb(216, 115, 115);
+    background-color: aqua;
+}*/
+.nav-item:active{
+    color: khaki;
+}

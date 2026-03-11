@@ -1,0 +1,15 @@
+article {
+    border: 10px solid rgb(255, 168, 216);
+    padding: 2rem;
+}
+
+main {
+    display: flex;
+    gap: 1rem;
+}
+
+@media(max-width:768px){
+    main{
+        flex-direction: column;
+    }
+}

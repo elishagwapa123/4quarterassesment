@@ -1,0 +1,45 @@
+.logo {
+	background: url('icons.png') no-repeat -105px 0;
+	width: 100px;
+	height: 100px;
+    transition: background 0.2s;
+}
+.logo:hover {
+	background: url('icons.png') no-repeat -105px -110px;
+	width: 100px;
+	height: 100px;
+}
+.logo2{
+	width: 100px;
+	height: 100px;
+	position: relative;
+}
+.logo2 img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+.logo-hover{
+	opacity: 0;
+}
+.logo-hover:hover{
+	opacity: 1;
+}
+
+@keyframes charWalk{
+	from {
+		background-position-x: 0;
+		background-position-y: 0;
+	}
+	to {
+		background-position-x: 0px;
+		background-position-y: -192px;
+	}
+}
+
+.character{
+	background: url('character.png') no-repeat 0 0;
+	width: 32px;
+	height: 48px;
+	animation: charWalk 1s steps(4) infinite;
+}

@@ -1,0 +1,15 @@
+.shape{
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    transition: transform 1s;
+}
+.shape:hover{
+    transform: rotateX(180deg);
+}
+.text{
+    transition: transform 1s;
+}
+.text:hover{
+    transition: translate(50px,0);
+} 
